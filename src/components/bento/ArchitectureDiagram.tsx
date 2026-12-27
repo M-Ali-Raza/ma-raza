@@ -61,7 +61,7 @@ export default function ArchitectureDiagram({
         Click a node to read the technical note.
       </p>
 
-      <div className="overflow-x-auto rounded-xl border border-neutral-200 bg-neutral-50 p-2 dark:border-neutral-800 dark:bg-neutral-900/40">
+      <div className="overflow-x-auto rounded-xl border border-neutral-300 bg-neutral-50 p-2 dark:border-neutral-800 dark:bg-neutral-900/40">
         <svg
           viewBox="0 0 640 260"
           className="h-auto w-full min-w-[520px]"
@@ -161,7 +161,7 @@ export default function ArchitectureDiagram({
       </div>
 
       {selected && (
-        <div className="mt-4 rounded-xl border border-neutral-200 p-4 dark:border-neutral-800">
+        <div className="mt-4 rounded-xl border border-neutral-300 p-4 dark:border-neutral-800">
           <div className="flex items-center gap-2">
             <h4 className="font-medium">{selected.label}</h4>
             <span

@@ -18,11 +18,11 @@ export default function About() {
           ))}
         </div>
 
-        <dl className="h-fit rounded-2xl border border-neutral-200 p-5 dark:border-neutral-800 dark:bg-neutral-900/40">
+        <dl className="h-fit rounded-2xl border border-neutral-300 p-5 dark:border-neutral-800 dark:bg-neutral-900/40">
           {facts.map((f, i) => (
             <div
               key={f.label}
-              className={i > 0 ? "mt-4 border-t border-neutral-200 pt-4 dark:border-neutral-800" : ""}
+              className={i > 0 ? "mt-4 border-t border-neutral-300 pt-4 dark:border-neutral-800" : ""}
             >
               <dt className="font-mono text-[11px] uppercase tracking-wider text-neutral-500">
                 {f.label}

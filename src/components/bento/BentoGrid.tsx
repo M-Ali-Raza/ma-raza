@@ -5,6 +5,7 @@ import { ArrowUpRight } from "lucide-react";
 import type { Project } from "@/data/projects/data";
 import ProjectDrawer from "./ProjectDrawer";
 import StatusBadge from "./StatusBadge";
+import ProjectImage from "./ProjectImage";
 
 const sizeClass = {
   lg: "sm:col-span-2 lg:row-span-2",
@@ -27,10 +28,20 @@ export default function BentoGrid({ projects }: { projects: Project[] }) {
             <button
               key={p.slug}
               onClick={() => setActiveSlug(p.slug)}
-              className={`group flex h-full flex-col justify-between rounded-2xl border border-neutral-200 bg-white p-5 text-left transition hover:border-neutral-400 hover:shadow-sm dark:border-neutral-800 dark:bg-neutral-900/40 dark:hover:border-neutral-600 ${
+              className={`group flex h-full flex-col justify-between rounded-2xl border border-neutral-300 bg-white p-5 text-left transition hover:border-neutral-400 hover:shadow-sm dark:border-neutral-800 dark:bg-neutral-900/40 dark:hover:border-neutral-600 ${
                 sizeClass[p.size ?? "sm"]
               }`}
             >
+              <ProjectImage
+                src={p.image}
+                alt=""
+                sizes={
+                  p.size === "sm"
+                    ? "(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
+                    : "(min-width: 1024px) 50vw, 100vw"
+                }
+                className="mb-4 aspect-video w-full"
+              />
               <div>
                 <div className="flex items-center justify-between">
                   <StatusBadge status={p.status} />
@@ -40,7 +51,9 @@ export default function BentoGrid({ projects }: { projects: Project[] }) {
                     className="text-neutral-400 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-black dark:group-hover:text-white"
                   />
                 </div>
-                <h3 className={`mt-4 font-semibold tracking-tight ${large ? "text-2xl" : "text-lg"}`}>
+                <h3
+                  className={`mt-4 font-semibold tracking-tight ${large ? "text-2xl" : "text-lg"}`}
+                >
                   {p.title}
                 </h3>
                 <p
@@ -57,7 +70,7 @@ export default function BentoGrid({ projects }: { projects: Project[] }) {
                   {p.stack.slice(0, large ? 6 : 4).map((s) => (
                     <li
                       key={s}
-                      className="rounded-md border border-neutral-200 px-1.5 py-0.5 font-mono text-[11px] text-neutral-600 dark:border-neutral-800 dark:text-neutral-400"
+                      className="rounded-md border border-neutral-300 px-1.5 py-0.5 font-mono text-[11px] text-neutral-600 dark:border-neutral-800 dark:text-neutral-400"
                     >
                       {s}
                     </li>

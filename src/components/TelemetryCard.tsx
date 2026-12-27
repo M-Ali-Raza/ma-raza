@@ -51,7 +51,7 @@ export default function TelemetryCard() {
   const max = Math.max(...samples, 1);
 
   return (
-    <div className="rounded-2xl border border-neutral-200 p-5 dark:border-neutral-800 dark:bg-neutral-900/40">
+    <div className="rounded-2xl border border-neutral-300 p-5 dark:border-neutral-800 dark:bg-neutral-900/40">
       <div className="flex items-center justify-between">
         <div className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-wider text-neutral-500">
           <Activity size={14} aria-hidden />
@@ -100,7 +100,7 @@ export default function TelemetryCard() {
         </div>
       </div>
 
-      <dl className="mt-5 grid grid-cols-3 gap-3 border-t border-neutral-200 pt-4 dark:border-neutral-800">
+      <dl className="mt-5 grid grid-cols-3 gap-3 border-t border-neutral-300 pt-4 dark:border-neutral-800">
         <Stat label="Median" value={median !== null ? `${median} ms` : "--"} />
         <Stat label="Region" value={info?.region ?? "--"} />
         <Stat label="Runtime" value={info?.node ?? "--"} />

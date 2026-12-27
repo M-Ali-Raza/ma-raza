@@ -22,7 +22,7 @@ export default function SandboxPanel({ sandbox }: { sandbox: Sandbox }) {
     <div className="space-y-4">
       <div>
         <p className="mb-2 font-mono text-xs text-neutral-500">Request</p>
-        <div className="rounded-xl border border-neutral-200 bg-neutral-50 p-4 font-mono text-xs dark:border-neutral-800 dark:bg-neutral-900/40">
+        <div className="rounded-xl border border-neutral-300 bg-neutral-50 p-4 font-mono text-xs dark:border-neutral-800 dark:bg-neutral-900/40">
           <p className="font-medium">{sandbox.title}</p>
           <pre className="mt-2 overflow-x-auto whitespace-pre-wrap text-neutral-600 dark:text-neutral-400">
             {sandbox.request}
@@ -44,7 +44,7 @@ export default function SandboxPanel({ sandbox }: { sandbox: Sandbox }) {
           <span>Response</span>
           {phase === "done" && <span>200 OK · {ms} ms · simulated</span>}
         </div>
-        <pre className="min-h-32 overflow-x-auto rounded-xl border border-neutral-200 bg-neutral-50 p-4 font-mono text-xs dark:border-neutral-800 dark:bg-neutral-900/40">
+        <pre className="min-h-32 overflow-x-auto rounded-xl border border-neutral-300 bg-neutral-50 p-4 font-mono text-xs dark:border-neutral-800 dark:bg-neutral-900/40">
           {phase === "done"
             ? JSON.stringify(sandbox.response, null, 2)
             : phase === "loading"

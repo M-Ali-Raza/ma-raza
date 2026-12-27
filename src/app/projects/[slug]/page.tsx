@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import { projects } from "@/data/projects/data";
 import { Suspense } from "react";
-import Image from "next/image";
+import ProjectImage from "@/components/bento/ProjectImage";
 import Link from "next/link";
 
 export function generateStaticParams() {
@@ -38,20 +38,20 @@ async function ProjectDetails({ params }: Props) {
         ← Back to projects
       </Link>
 
-      <h1 className="mt-6 text-4xl font-bold tracking-tight">{project.title}</h1>
+      <h1 className="mt-6 text-4xl font-bold tracking-tight">
+        {project.title}
+      </h1>
       <p className="mt-3 text-lg text-neutral-600 dark:text-neutral-400">
         {project.summary}
       </p>
 
-      <div className="relative mt-8 aspect-video overflow-hidden rounded-2xl border border-neutral-200 dark:border-neutral-800">
-        <Image
-          src={project.image}
-          alt={`${project.title} screenshot`}
-          fill
-          className="object-cover"
-          priority
-        />
-      </div>
+      <ProjectImage
+        src={project.image}
+        alt={`${project.title} screenshot`}
+        sizes="(min-width: 768px) 672px, 100vw"
+        priority
+        className="mt-8 aspect-video w-full"
+      />
 
       <div className="mt-8 flex flex-wrap gap-3 text-sm">
         {project.links.live && (

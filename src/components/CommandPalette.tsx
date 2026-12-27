@@ -121,7 +121,7 @@ export default function CommandPalette({
       <button
         onClick={() => setOpen(true)}
         aria-label="Open command menu"
-        className="inline-flex items-center gap-2 rounded-full border border-neutral-200 px-3 py-1.5 text-neutral-600 transition hover:bg-neutral-100 dark:border-neutral-800 dark:text-neutral-400 dark:hover:bg-neutral-900"
+        className="inline-flex items-center gap-2 rounded-full border border-neutral-300 px-3 py-1.5 text-neutral-600 transition hover:bg-neutral-100 dark:border-neutral-800 dark:text-neutral-400 dark:hover:bg-neutral-900"
       >
         <Search size={14} aria-hidden />
         <kbd className="hidden font-mono text-xs sm:inline">
@@ -136,11 +136,11 @@ export default function CommandPalette({
         loop
         overlayClassName="fixed inset-0 z-[70] bg-black/40 backdrop-blur-sm"
         contentClassName="fixed left-1/2 top-[15%] z-[70] w-[92vw] max-w-lg -translate-x-1/2"
-        className="overflow-hidden rounded-2xl border border-neutral-200 bg-white shadow-2xl dark:border-neutral-800 dark:bg-neutral-950"
+        className="overflow-hidden rounded-2xl border border-neutral-300 bg-white shadow-2xl dark:border-neutral-800 dark:bg-neutral-950"
       >
         <Command.Input
           placeholder="Type a command or search…"
-          className="w-full border-b border-neutral-200 bg-transparent px-4 py-3.5 text-sm outline-none placeholder:text-neutral-500 dark:border-neutral-800"
+          className="w-full border-b border-neutral-300 bg-transparent px-4 py-3.5 text-sm outline-none placeholder:text-neutral-500 dark:border-neutral-800"
         />
         <Command.List className="max-h-80 overflow-y-auto p-2">
           <Command.Empty className="px-3 py-6 text-center text-sm text-neutral-500">
@@ -230,7 +230,7 @@ export default function CommandPalette({
           </Command.Group>
         </Command.List>
 
-        <div className="flex items-center justify-end gap-4 border-t border-neutral-200 px-4 py-2 font-mono text-[11px] text-neutral-500 dark:border-neutral-800">
+        <div className="flex items-center justify-end gap-4 border-t border-neutral-300 px-4 py-2 font-mono text-[11px] text-neutral-500 dark:border-neutral-800">
           <span>↵ select</span>
           <span>esc close</span>
         </div>
@@ -244,7 +244,7 @@ export default function CommandPalette({
             className="pointer-events-none fixed bottom-6 left-1/2 z-[80] -translate-x-1/2"
           >
             {toast && (
-              <div className="flex items-center gap-2 rounded-full border border-neutral-200 bg-white px-4 py-2 text-sm shadow-lg dark:border-neutral-800 dark:bg-neutral-900">
+              <div className="flex items-center gap-2 rounded-full border border-neutral-300 bg-white px-4 py-2 text-sm shadow-lg dark:border-neutral-800 dark:bg-neutral-900">
                 <Check size={14} className="text-emerald-500" aria-hidden />
                 {toast}
               </div>

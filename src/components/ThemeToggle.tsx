@@ -21,7 +21,7 @@ function toggle() {
     <button
       onClick={toggle}
       aria-label="Toggle theme"
-      className="rounded-full border border-neutral-200 px-3 py-1.5 text-sm transition hover:bg-neutral-100 dark:border-neutral-800 dark:hover:bg-neutral-900"
+      className="rounded-full border border-neutral-300 px-3 py-1.5 text-sm transition hover:bg-neutral-100 dark:border-neutral-800 dark:hover:bg-neutral-900"
     >
       {dark ? "☀️" : "🌙"}
     </button>

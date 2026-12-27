@@ -8,7 +8,7 @@ export default function Skills() {
         {skills.map((g) => (
           <div
             key={g.group}
-            className="rounded-2xl border border-neutral-200 p-5 dark:border-neutral-800"
+            className="rounded-2xl border border-neutral-300 p-5 dark:border-neutral-800"
           >
             <h3 className="font-medium">{g.group}</h3>
             <ul className="mt-3 flex flex-wrap gap-2">

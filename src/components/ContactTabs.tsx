@@ -55,11 +55,11 @@ export default function ContactTabs({ email, resume, targetRole }: Props) {
   const [tab, setTab] = useState<TabId>("hiring");
 
   return (
-    <div className="overflow-hidden rounded-2xl border border-neutral-200 dark:border-neutral-800">
+    <div className="overflow-hidden rounded-2xl border border-neutral-300 dark:border-neutral-800">
       <div
         role="tablist"
         aria-label="Contact options"
-        className="flex border-b border-neutral-200 dark:border-neutral-800"
+        className="flex border-b border-neutral-300 dark:border-neutral-800"
       >
         {TABS.map((t) => (
           <button
