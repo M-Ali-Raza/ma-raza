@@ -13,6 +13,12 @@ const sizeClass = {
   sm: "",
 } as const;
 
+const imageClass = {
+  lg: "aspect-video lg:aspect-auto lg:min-h-48 lg:flex-1",
+  md: "aspect-[5/2]",
+  sm: "aspect-video",
+} as const;
+
 export default function BentoGrid({ projects }: { projects: Project[] }) {
   const [activeSlug, setActiveSlug] = useState<string | null>(null);
   const close = useCallback(() => setActiveSlug(null), []);
@@ -40,7 +46,7 @@ export default function BentoGrid({ projects }: { projects: Project[] }) {
                     ? "(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
                     : "(min-width: 1024px) 50vw, 100vw"
                 }
-                className="mb-4 aspect-video w-full"
+                className={`mb-4 w-full ${imageClass[p.size ?? "sm"]}`}
               />
               <div>
                 <div className="flex items-center justify-between">
