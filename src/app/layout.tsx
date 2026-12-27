@@ -22,30 +22,35 @@ export const metadata: Metadata = {
   },
   description:
     "Portfolio of Muhammad Ali Raza, a full-stack developer building web products with Next.js, TypeScript and Tailwind CSS.",
-    metadataBase: new URL(site.url),
-openGraph: {
-  type: "website",
-  siteName: site.name,
-  title: "Muhammad Ali Raza | Full-Stack Developer",
-  description: site.tagline,
+  metadataBase: new URL(site.url),
+  openGraph: {
+    type: "website",
+    siteName: site.name,
+    title: "Muhammad Ali Raza | Full-Stack Developer",
+    description: site.tagline,
+  },
+  icons: {
+  icon: "/logo.png",
 },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" suppressHydrationWarning>
-  <head>
-    <script
-      dangerouslySetInnerHTML={{
-        __html: `try{var t=localStorage.getItem('theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')}catch(e){}`,
-      }}
-    />
-  </head>
-  <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
-    <Navbar />
-    {children}
-    <Footer />
-  </body>
-</html>
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try{var t=localStorage.getItem('theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')}catch(e){}`,
+          }}
+        />
+      </head>
+      <body
+        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+      >
+        <Navbar />
+        {children}
+        <Footer />
+      </body>
+    </html>
   );
 }
